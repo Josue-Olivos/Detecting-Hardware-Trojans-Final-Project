@@ -1,30 +1,54 @@
-# Detecting-Hardware-Trojans-Final-Project
-EE 462/562 Final Project. Hardware Trojan detection using LightGBM and PCA with Gaussian Naive Bayes. This project builds on Kkalais’s Hardware-Trojan-Detection repository and uses its dataset and original Python files.
+# Hardware Trojan Detection using PCA with Gaussian Naive Bayes & LightGBM
 
+## Project Overview
+Hardware Trojans are intential circuit modifications that can corrupt results, leak information, or interrupt operation. This a problem today that requires the detection of Hardware Trojans to prevent these modifications
 
-Hardware Trojan Detection Using PCA with Gaussian Naive Bayes and LightGBM
-Project Overview
-Hardware Trojans are intentional modifications to a circuit that can alter its behavior, leak sensitive information, or disrupt operation. This project evaluates whether machine learning models can distinguish Trojan-infected circuits from Trojan-free circuits using area and power features.
+This project uses the provided Python code that preprocesses data that is also provided from Kalais [1]. This preprocessed data is then used to implement the two algorithms, PCA with Gaussian Naive Bayes and LightGBM in our project.
+## Installation and setup instructions
+Spyder with Python version 3.11 will need to be installed to run the code. Additionally, libraries pandas, numpy, sklearn, openpyxl, and lightgbm will be needed. To install them, enter in console the following command:
+```
+pip3 install pandas scikit-learn numpy lightgbm openpyxl
 
-We implemented and compared two approaches: principal component analysis (PCA) followed by Gaussian Naive Bayes, and LightGBM. Both use the circuit dataset and Python preprocessing code provided by Konstantinos Kalais [1]. We evaluated the models using accuracy, macro F1 score, and training time.
-Repository Contents
-File	Description
-preprocess.py	Prepares the circuit data for classification using preprocessing code from Kalais [1].
-implementedcode.py	Runs both classification models and prints their evaluation results.
-HEROdata2.xlsx	Contains the features Kalais extracted from Trust-Hub benchmark circuits [1].
+```
+You will also need to download the codes with the excel file that contains the data
 
+``` 
+preprocess.py
+```
 
-Installation and Setup
-We ran the project in Spyder using Python 3.11.
-1. Download preprocess.py, implementedcode.py, and HEROdata2.xlsx and place them in the same folder.
-2. Open a terminal in the Python environment that Spyder uses and install the required packages.
-   python -m pip install pandas scikit-learn numpy lightgbm openpyxl
-Running the Code
-1. Open implementedcode.py in Spyder.
-2. Set Spyder’s working directory to the folder containing the three project files.
-3. Click Run file or press F5. The results for both models will appear in the Spyder console.
-References
-[1] Konstantinos Kalais. Machine Learning Techniques for Hardware Trojan Detection. Source of the circuit dataset and original Python preprocessing code.
-Authors
-- Jorge Hernandez Jr.
-- Josue Olivos
+``` 
+implementedcode.py
+``` 
+
+``` 
+HEROdata2.xlsx
+``` 
+
+Put these files under one folder so that the code can run without errors.
+
+## How to run the code
+
+Open Spyder IDE and open implementedcode.py. Click the green triangle that says run file or press F5 to run the file. This will then show the results in the console.
+
+## Required Dependencies
+``` 
+Spyder IDE with Python Version 3.11
+Libraries: pandas, scikit-learn, numpy, lightgbm, and openpyxl
+Files preprocess.py, implementedcode.py, and HEROdata2.xlsx
+``` 
+
+## Repository Contents
+**preprocess.py** - contains the code to run the preprocessed data provided by Kalais [1]
+
+**implementedcode.py** - contains the code to run the two implemented machine learning algorithms for Hardware Trojan detection, PCA with Gaussian Naive Bayes and LightGBM. Additionally, results are also printed out.
+
+**HEROdata2.xlsx** - contains the data obtained by Kalais [1] from extracting features of circuits from Trust-Hub.
+
+## References
+
+* [1] **Machine Learning Techniques for Hardware Trojan Detection** by Konstantinos Kalais – Used for data preprocessing. ([Repository Link](https://github.com/Kkalais/Hardware-Trojan-Detection/tree/master?tab=readme-ov-file))
+
+## Authors
+Jorge Hernandez Jr
+
+Josue Olivos
