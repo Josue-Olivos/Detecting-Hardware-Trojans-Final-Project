@@ -17,7 +17,7 @@ preprocess.py
 ```
 
 ``` 
-implementedcode.py
+main.py
 ``` 
 
 ``` 
@@ -40,7 +40,7 @@ Files preprocess.py, implementedcode.py, and HEROdata2.xlsx
 ## Repository Contents
 **preprocess.py** - contains the code to run the preprocessed data provided by Kalais [1]
 
-**implementedcode.py** - contains the code to run the two implemented machine learning algorithms for Hardware Trojan detection, PCA with Gaussian Naive Bayes and LightGBM. Additionally, results are also printed out.
+**main.py** - contains the code to run the two implemented machine learning algorithms for Hardware Trojan detection, PCA with Gaussian Naive Bayes and LightGBM. Additionally, results are also printed out.
 
 **HEROdata2.xlsx** - contains the data obtained by Kalais [1] from extracting features of circuits from Trust-Hub.
 
